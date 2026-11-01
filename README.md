@@ -92,9 +92,6 @@ I'm **Rayhan Aziel Abbrar**, also known as **0xAnakMommy** or **Zhao Han** — a
 
 ---
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=FFD700&height=55&section=header&text=guidebloc&fontSize=20&fontColor=FFD700&animation=twinkling"/>
-</div>
 
 <div align="center">
 
