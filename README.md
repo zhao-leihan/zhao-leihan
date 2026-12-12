@@ -1,158 +1,169 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1128,50:1B2845,100:0A1128&height=220&section=header&text=0xAnakMommy&fontSize=58&fontColor=FFD700&animation=fadeIn&fontAlignY=35&desc=CEO+%26+Founder+%40+guidebloc+%7C+Trust+Lesson+%7C+Zytherion&descAlignY=55&descSize=16&descColor=FFD700" width="100%"/>
+# Hi, I'm Rayhan Aziel Abbrar 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=800&color=FFD700&center=true&vCenter=true&width=680&lines=Rayhan+Aziel+Abbrar+%2F+Zhao+Han;CEO+%26+Founder+of+guidebloc+%26+Trust+Lesson;Architecting+Zytherion+%E2%80%94+a+Post-Quantum+L1;Building+in+public%2C+shipping+in+silence" alt="Typing SVG" />
+**Blockchain Architect · Systems & Compiler Engineer · Full-Stack Web3 Developer**
 
-<br>
+📍 Jakarta, Indonesia
 
-[![guidebloc](https://img.shields.io/badge/🌐_guidebloc.com-0A1128?style=for-the-badge&logoColor=FFD700)](https://guidebloc.com)
-[![Trust Lesson](https://img.shields.io/badge/🎓_trust--lesson.xyz-0A1128?style=for-the-badge&logoColor=FFD700)](https://trust-lesson.xyz)
-[![Zytherion](https://img.shields.io/badge/⛓_Zytherion_L1-1B2845?style=for-the-badge&logoColor=FFD700)](https://guidebloc.com)
-
-</div>
-
-<br>
-
-<table align="center">
-<tr>
-<td>
-
-```yaml
-whoami:
-  full_name: "Rayhan Aziel Abbrar"
-  nickname: "0xAnakMommy"
-  alias: "Zhao Han"
-  role: "CEO & Founder / Full-Stack Blockchain Developer / PQC Researcher"
-  building:
-    - "guidebloc — Web3 tourism guide & freelance marketplace with escrow"
-    - "Trust Lesson — P2P mentorship with milestone escrow & on-chain reputation"
-    - "Zytherion (Aescula) — post-quantum Layer-1 blockchain"
-  status: "building quietly, shipping consistently"
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## About
-
-I'm **Rayhan Aziel Abbrar**, also known as **0xAnakMommy** or **Zhao Han** — a Full-Stack Blockchain Developer focused on bridging Post-Quantum Cryptography with real-world decentralized products.
-
-Right now I'm building three things:
-
-- **[guidebloc](https://guidebloc.com)** — my main venture. A Web3 + AI-powered tourism platform: book verified local guides worldwide with **smart-contract escrow** on Avalanche C-Chain. USDT/USDC stablecoin payments, ID-verified guides, 90% direct payouts, and zero payment disputes. *Explore the world, pay in the future.*
-- **[Trust Lesson](https://trust-lesson.xyz)** — a global P2P skill exchange. Book mentors, tutors & consultants with **milestone-based smart escrow**, portable on-chain reputation, and verifiable credentials for every completed session. Learn. Grow. Earn — with zero-risk protection.
-- **Zytherion (Aescula)** — a post-quantum Layer-1 blockchain built on **TFHE, Ring-LWR, and Dilithium5** signatures. Currently in active architecture & research phase.
-
-I also founded **SawitNews.net**, a full-stack news & content platform.
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=FFD700&height=55&section=header&text=Flagship%20Products&fontSize=20&fontColor=FFD700&animation=twinkling"/>
-</div>
-
-<div align="center">
-
-<a href="https://guidebloc.com">
-<img src="https://www.guidebloc.com/assets/logo.png" width="90"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://trust-lesson.xyz">
-<img src="https://github.com/zhao-leihan/Trust-Lesson/blob/main/public/TL.png?raw=true" width="90"/>
-</a>
-
-<br><br>
-
-[![CEO](https://img.shields.io/badge/CEO-0A1128?style=for-the-badge&logoColor=FFD700)](#)
-[![Blockchain Developer](https://img.shields.io/badge/Blockchain_Developer-0A1128?style=for-the-badge&logoColor=FFD700)](#)
-[![Smart Contracts](https://img.shields.io/badge/Smart_Contracts-1B2845?style=for-the-badge&logo=ethereum&logoColor=FFD700)](#)
-[![Post-Quantum](https://img.shields.io/badge/Post_Quantum_Cryptography-1B2845?style=for-the-badge&logo=hackthebox&logoColor=FFD700)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rayhannn.pages.dev-0A0A0A?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://rayhannn.pages.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rayhan_Aziel_Abbrar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rayhan-aziel-abbrar-71773b34a)
 
 </div>
 
 ---
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=FFD700&height=55&section=header&text=Tech%20Stack&fontSize=20&fontColor=FFD700&animation=twinkling"/>
-</div>
+## 🧭 About Me
 
-<div align="center">
+I build **non-custodial escrow marketplaces** and low-level systems on the blockchain. I'm the founder of **GuideBloc** and **Trust Lesson**, the architect of a quantum-resistant Layer-1 chain called **Zytherion-PQC-Chain**, and the creator of **Ray.js**, a full-stack JavaScript meta-framework with its own compiler.
+
+- 🎓 Informatics undergraduate at **Universitas Mercu Buana** (GPA 3.80 / 4.00)
+- 🌐 Cisco **CCNA** certified (Introduction to Networks; Switching, Routing, and Wireless Essentials)
+- 🔐 Interested in post-quantum cryptography, account abstraction, compilers, and distributed systems
+
+---
+
+## 🚀 Featured Projects
+
+### 🧳 [GuideBloc](https://github.com/zhao-leihan/GuideBloc) · [guidebloc.com](https://www.guidebloc.com)
+Decentralized travel marketplace connecting tourists with ID-verified local guides.
+- Solidity 0.8.24 escrow with OpenZeppelin, EIP-712 signed quotes, EIP-2612 permit deposits, and bonded, arbitrated disputes
+- Atomic on-chain payouts (90% guide / 10% protocol) with no server-side key custody
+- Passkey smart accounts (ERC-4337) with gasless relaying, so no seed phrase or external wallet is needed
+- Deployed on Ethereum Sepolia and Avalanche C-Chain
+
+`Solidity` `Hardhat` `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `ERC-4337`
+
+### 🎓 [Trust Lesson](https://github.com/zhao-leihan/Trust-Lesson) · [trust-lesson.xyz](https://trust-lesson.xyz)
+Peer-to-peer mentorship marketplace on Arbitrum. Mentors keep 100% of their listed price; learners pay a 10% protocol fee.
+- 8 Solidity contracts: milestone escrow, soulbound credentials (W3C JSON-LD + EIP-712), reputation, skill graph, mentor staking with slashing, and a 3-of-5 dispute jury
+- Gasless onboarding with ERC-4337 (Pimlico Paymaster) and a card / Apple Pay on-ramp to USDC
+- Full-stack app with Next.js 15, Hono, Prisma, a Ponder indexer, and Cloudflare Stream/R2
+
+`Solidity` `Arbitrum` `Hono` `Ponder` `viem` `IPFS`
+
+### 🛡️ [Zytherion-PQC-Chain](https://github.com/Zytherion/Zytherion-PQC-Chain)
+Quantum-resistant Layer-1 blockchain written in Go.
+- **ML-DSA-87** (Dilithium5) for validator consensus signatures and **ML-KEM-1024** (Kyber1024) with HKDF for P2P key encapsulation
+- Fully Homomorphic Encryption engine (TFHE via `tfhe-rs` and CGo) for encrypted on-chain arithmetic
+- Distributed shard storage using Reed-Solomon erasure coding (12 data + 4 parity) and Merkle tree integrity checks
+
+`Go` `Rust` `Cosmos SDK` `CometBFT` `TFHE` `P2P`
+
+### ⚡ [Ray.js (Rayhan.js)](https://github.com/zhao-leihan/Rayhan.js)
+Full-stack JavaScript meta-framework with a single-file component format (`.ray`).
+- Custom AST parser and Dual-AST compiler with **Zero Server Leak** protection
+- Fine-grained reactive signals with no Virtual DOM
+- Streaming SSR (chunked transfer), WebSocket HMR, and multi-target builds (Node.js and Cloudflare Workers)
+- Official VS Code extension with syntax highlighting and validation
+
+`TypeScript` `Node.js` `Compiler` `Signals` `SSR`
+
+### 🏎️ F1 Telemetry Analyzer · [f1-hub-nine.vercel.app](https://f1-hub-nine.vercel.app)
+Formula 1 telemetry and predictive analytics platform.
+- Cornering, brake, and throttle trace analysis with driver comparisons
+- Lap-time forecasting with Scikit-learn served through FastAPI
+- Telemetry datasets stored on IPFS, with verification hashes anchored on Ethereum Sepolia
+
+`Next.js` `FastAPI` `Scikit-learn` `IPFS`
+
+---
+
+## 🛠️ Tech Stack
 
 **Languages**
 
-[![My Skills](https://skillicons.dev/icons?i=go,python,rust,solidity,ts,java,kotlin,cpp&theme=dark)](https://skillicons.dev)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![x86 ASM](https://img.shields.io/badge/x86_Assembly-6E4C13?style=flat-square)
 
 **Blockchain & Cryptography**
 
-[![My Skills](https://skillicons.dev/icons?i=solidity,ethereum,ipfs&theme=dark)](https://skillicons.dev)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Arbitrum](https://img.shields.io/badge/Arbitrum-28A0F0?style=flat-square&logo=arbitrum&logoColor=white)
+![Avalanche](https://img.shields.io/badge/Avalanche-E84142?style=flat-square&logo=avalanche&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
+![Cosmos](https://img.shields.io/badge/Cosmos_SDK-2E3148?style=flat-square&logo=cosmos&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black)
+![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&logo=openzeppelin&logoColor=white)
+![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
 
-**Frameworks & Tools**
+`ERC-4337` `EIP-712` `SIWE` `Passkeys` `ZKP` `TFHE` `ML-DSA-87` `ML-KEM-1024` `CosmWasm` `Ethers.js` `Viem` `Wagmi`
 
-[![My Skills](https://skillicons.dev/icons?i=nextjs,react,fastapi,vue,spring,supabase,tailwind,flutter,postgres,docker&theme=dark)](https://skillicons.dev)
+**Frontend & Backend**
 
-**AI & Data**
+![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-[![My Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark)](https://skillicons.dev)
+**Data, Cloud & Infra**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**AI/ML & Networking**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+
+---
+
+## 💼 Currently
+
+- 🧳 **Founder & CEO**, GuideBloc (2025 – present): 5th place in a blockchain innovation tournament
+- 🎓 **Founder & Architect**, Trust Lesson (Sept 2026 – present)
+- ⚡ **Lead Software Architect & Creator**, Ray.js open-source project (2026 – present)
+
+---
+
+## 📜 Certifications
+
+- CCNA: Switching, Routing, and Wireless Essentials, Cisco Networking Academy (Nov 2026)
+- CCNA: Introduction to Networks, Cisco (Jun 2025)
+- Fundamental Programming with Python, Binus Center (Nov 2022)
+- Logical Programming with Java, Binus Center (Aug 2022)
+- Logical Programming with C++, Binus Center (Mar 2022)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Rayhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=zhao-leihan&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zhao-leihan&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=FFD700&height=55&section=header&text=GitHub%20Stats&fontSize=20&fontColor=FFD700&animation=twinkling"/>
-</div>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=zhao-leihan&show_icons=true&theme=transparent&hide_border=true&bg_color=0A1128&title_color=FFD700&icon_color=FFD700&text_color=c9d1d9&border_color=FFD700" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=zhao-leihan&theme=transparent&hide_border=true&background=0A1128&stroke=FFD700&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&sideLabels=FFD700&currStreakNum=FFD700&sideNums=FFD700&dates=c9d1d9" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhao-leihan&layout=compact&theme=transparent&hide_border=true&bg_color=0A1128&title_color=FFD700&text_color=c9d1d9&border_color=FFD700" width="48%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zhao-leihan&theme=minimal&hide_border=true&bg_color=0A1128&color=FFD700&line=FFD700&point=FFFFFF" width="48%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=zhao-leihan&theme=onedark&no-frame=true&column=7&margin-w=10&margin-h=10" width="90%"/>
-
-</div>
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="70%"/>
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
-
----
-
-## Ventures
-
-| Product | Role | Stack | Focus |
-|---|---|---|---|
-| **[guidebloc](https://guidebloc.com)** 🌐 | CEO & Founder | Next.js, FastAPI, Avalanche C-Chain, Zytherion | Web3 tourism guide & freelance marketplace — smart-contract escrow, ID-verified guides, stablecoin payouts |
-| **[Trust Lesson](https://trust-lesson.xyz)** 🎓 | CEO & Founder | Next.js, Smart Contracts, Arbitrum | Global P2P mentorship — milestone escrow, portable on-chain reputation, verifiable credentials |
-| **Zytherion (Aescula)** ⛓ | Founder & Lead Architect | Go, TFHE, Ring-LWR, Dilithium5 | Post-quantum Layer-1 blockchain — *in architecture & research* |
-| SawitNews.net | Founder & Full-Stack Developer | Vue.js, Node.js, PostgreSQL | News & content platform |
-
----
-
-<div align="center">
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A1128?style=for-the-badge&logo=linkedin&logoColor=FFD700)](https://linkedin.com/in/rayhan-aziel-abbrar-71773b34a)
-[![GitHub](https://img.shields.io/badge/GitHub-0A1128?style=for-the-badge&logo=github&logoColor=FFD700)](https://github.com/zhao-leihan)
-[![guidebloc](https://img.shields.io/badge/guidebloc.com-0A1128?style=for-the-badge&logo=googlechrome&logoColor=FFD700)](https://guidebloc.com)
-[![Trust Lesson](https://img.shields.io/badge/trust--lesson.xyz-0A1128?style=for-the-badge&logo=googlechrome&logoColor=FFD700)](https://trust-lesson.xyz)
-[![Email](https://img.shields.io/badge/Email-0A1128?style=for-the-badge&logo=gmail&logoColor=FFD700)](mailto:rayhanazielabbrar@gmail.com)
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=zhao-leihan&label=Profile+Views&color=FFD700&style=for-the-badge" alt="profile views"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1128,50:1B2845,100:0A1128&height=100&section=footer"/>
+💬 Open to collaborating on Web3, compilers, and cryptography projects. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/rayhan-aziel-abbrar-71773b34a) or my [portfolio](https://rayhannn.pages.dev).
 
 </div>
